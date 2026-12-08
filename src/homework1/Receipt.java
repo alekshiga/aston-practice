@@ -1,9 +1,11 @@
-public final class Order {
+package homework1;
+
+public final class Receipt {
 
     private final Product product;
     private final int quantity;
 
-    public Order(Product product, int quantity) {
+    public Receipt(Product product, int quantity) {
         this.product = new Product(
                 product.getName(),
                 product.getPrice()
